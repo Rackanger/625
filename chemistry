@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaving Cert Chemistry: Free Notes for Everyone</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--sf:#fff;--ink:#12203a;--mu:#5b6880;--ln:#e1e6ee;--ac:#0d9467;--as:#dff5ec;--wm:#f2a900;--ws:#fff3d1;--bad:#d64545;--bs:#fde6e6;--h:"Bricolage Grotesque",system-ui,sans-serif;--b:"Figtree",system-ui,sans-serif}
+[data-theme=dark]{--bg:#0c1424;--sf:#141f36;--ink:#eaf0fb;--mu:#9aa8c2;--ln:#24324f;--ac:#34d399;--as:#12372f;--ws:#3a2f10;--bad:#f87171;--bs:#3b1d24}
+*{box-sizing:border-box;margin:0}body{font-family:var(--b);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:6px}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:60px}
+.brand{font:800 1.15rem var(--h);display:flex;gap:10px;align-items:center}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:.9rem}
+.ib{border:0;background:none;cursor:pointer;font-size:1.1rem;padding:8px;border-radius:10px;color:var(--ink)}
+h1,h2,h3{font-family:var(--h);line-height:1.15;letter-spacing:-.01em}
+.hero{padding:48px 0 24px}.hero h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;max-width:15em}
+.hero p{color:var(--mu);margin-top:12px;font-size:1.1rem;max-width:52ch}
+.search{margin:22px 0;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:4px 14px;max-width:480px;display:flex;gap:8px}
+.search input{flex:1;border:0;background:none;font:inherit;color:var(--ink);padding:11px 0;outline:0}
+.meter{margin:8px 0 18px}.meter small{color:var(--mu)}.track{height:8px;background:var(--ln);border-radius:9px;margin-top:6px;overflow:hidden}.fill{height:100%;background:var(--ac);transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;padding-bottom:48px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card:hover,.card.done{border-color:var(--ac)}
+.num{width:38px;height:38px;border-radius:11px;background:var(--as);color:var(--ac);font:800 1.1rem var(--h);display:grid;place-items:center}
+.card.done .num{background:var(--ac);color:#fff}.card h3{font-size:1.15rem}.card p{color:var(--mu);font-size:.92rem}
+.btn{padding:9px 15px;border-radius:10px;font:600 .92rem var(--b);border:1px solid var(--ln);background:var(--sf);color:var(--ink);cursor:pointer;display:inline-block}
+.btn:hover{border-color:var(--ac)}.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.crumb{display:inline-block;margin:22px 0 8px;color:var(--mu);font-weight:500}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.top h1{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:800}
+.chk{display:flex;gap:8px;align-items:center;color:var(--mu);cursor:pointer}.chk input{accent-color:var(--ac);width:18px;height:18px}
+.tabs{display:flex;gap:6px;margin:18px 0;border-bottom:1px solid var(--ln);overflow-x:auto}
+.tab{padding:10px 14px;font-weight:600;color:var(--mu);border-bottom:3px solid transparent;white-space:nowrap}.tab.on{color:var(--ac);border-color:var(--ac)}
+.panel{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:24px;margin-bottom:32px}
+.panel ul{padding-left:20px}.panel li{margin:8px 0;max-width:70ch}.panel h3{margin:0 0 10px}
+.fcard{display:block;width:100%;min-height:210px;border:2px solid var(--ln);background:var(--bg);border-radius:16px;padding:28px;font:500 1.2rem var(--b);color:var(--ink);cursor:pointer;text-align:center;margin:10px 0 16px}
+.fcard.f{background:var(--as);border-color:var(--ac)}.fcard small{display:block;color:var(--mu);font-size:.8rem;margin-bottom:10px}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.meta{color:var(--mu);text-align:center;font-size:.9rem}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 16px;border:1px solid var(--ln);border-radius:12px;background:var(--bg);font:500 1rem var(--b);color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--ac)}.opt.ok{background:var(--as);border-color:var(--ac)}.opt.no{background:var(--bs);border-color:var(--bad)}
+.exp{margin:12px 0;padding:12px 14px;background:var(--ws);border-radius:10px}
+details{margin-top:14px;border:1px solid var(--ln);border-radius:12px;padding:12px 16px;background:var(--bg)}summary{cursor:pointer;font-weight:600}
+.tip{background:var(--ws);border-radius:12px;padding:14px 16px;margin:10px 0}
+footer{border-top:1px solid var(--ln);padding:24px 0 36px;color:var(--mu);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="w bar"><a class="brand" href="#/"><span class="logo">Ch</span>LC Chemistry</a><button class="ib" id="th" aria-label="Toggle dark mode">🌙</button></div></header>
+<main class="w" id="app"></main>
+<footer><div class="w">Free forever, made for every Leaving Cert student. Not affiliated with the State Examinations Commission. Always check against the official syllabus and past papers at examinations.ie.</div></footer>
+
+<script>
+/* ===== CONTENT: edit or add here. f = flashcards [q,a]; z = quiz [q,[options],correctIndex,explanation]; e = exam tips; x = exam-style question [q,answer] ===== */
+const D=[
+{t:"The Nature of Science",d:"How scientists work, models and chemistry in society",
+s:["Scientists <b>observe</b>, form a <b>hypothesis</b>, test it with <b>experiments</b>, then draw conclusions. Results that keep being confirmed support a <b>theory</b>.","Findings are shared and checked by other scientists (<b>peer review</b>) so errors are caught and results can be repeated.","Scientific ideas are <b>modified over time</b> when new evidence appears. This is a strength of science, not a weakness.","Science is a <b>global enterprise</b>: scientists from many countries build on each other’s work.","A <b>model</b> is a simplified representation of something that helps us explain and predict. Models have limits and get improved.","Chemistry affects society through medicines, materials, food, energy and the environment, with benefits and risks."],
+f:[["What is a hypothesis?","A testable explanation or prediction that can be checked by experiment."],["What is peer review?","Experts in the field check research before it is accepted and published."],["What is a scientific model?","A simplified representation used to explain observations and make predictions."],["Why do scientific ideas change?","New evidence or better experiments show the old idea is incomplete or wrong."],["Give one benefit and one risk of chemistry in society.","Benefit: medicines. Risk: pollution from industrial waste."],["What is a theory?","A well-tested explanation supported by lots of evidence."]],
+z:[["What comes after forming a hypothesis?",["Publishing a law","Testing it with experiments","Ignoring the results","Writing a conclusion"],1,"Hypotheses are tested before conclusions are drawn."],["Why is peer review important?",["It makes research faster","Experts check the work for errors","It proves a theory is true","It replaces experiments"],1,"Independent checking improves reliability."],["A model in chemistry is…",["An exact copy of reality","A simplified representation that explains and predicts","A fact that never changes","A type of experiment"],1,"Models are useful but limited, and can be improved."]],
+e:["Use the exact verbs in the question: <b>state</b> means short, <b>explain</b> means give a reason.","For ‘how scientists work’, name the steps in order and give an example.","Use real examples, such as the atomic model changing over time, to show how ideas are modified."],
+x:["Explain how scientific ideas can change over time. (6 marks)","Any 2 points with a clear example, e.g. new evidence appears (such as Rutherford’s gold foil experiment); old model is modified or replaced (plum pudding → nuclear model); results are shared and checked by other scientists; the new model explains more observations."]},
+
+{t:"Atomic Structure: The Nuclear Model",d:"Thomson, Rutherford, proton, neutron",
+s:["<b>Thomson (1897)</b> discovered the electron and proposed the <b>plum pudding model</b>: electrons embedded in a positive sphere.","<b>Rutherford’s gold foil experiment</b>: alpha particles were fired at thin gold foil. Most passed straight through, a few were deflected, and very few bounced back.","Conclusion: an atom is mostly <b>empty space</b> with a tiny, dense, positively charged <b>nucleus</b> containing nearly all the mass.","Rutherford later identified the <b>proton</b>. <b>Chadwick (1932)</b> discovered the <b>neutron</b>.","Proton: mass 1, charge +1. Neutron: mass 1, charge 0. Electron: mass about 1/1840, charge −1.","<b>Limitations</b>: the model could not explain how electrons are arranged or why they do not spiral into the nucleus."],
+f:[["What did Thomson discover?","The electron (1897)."],["What did most alpha particles do in the gold foil experiment?","Passed straight through, showing atoms are mostly empty space."],["What did the few particles that bounced back show?","The nucleus is very small, dense and positively charged."],["Who discovered the neutron?","James Chadwick, 1932."],["Relative mass and charge of an electron?","Mass about 1/1840; charge −1."],["Main limitation of Rutherford’s model?","It could not explain the arrangement or stability of electrons."]],
+z:[["Which experiment led to the nuclear model?",["Gold foil experiment","Cathode ray tube","Oil drop","Flame test"],0,"Rutherford’s gold foil experiment."],["Most alpha particles passed straight through. This showed…",["Atoms are mostly empty space","The nucleus is negative","Electrons are heavy","Gold is unreactive"],0,"Little was in their way, so atoms are mostly empty."],["Who discovered the neutron?",["Thomson","Rutherford","Chadwick","Bohr"],2,"Chadwick, 1932."],["Which particle has no charge?",["Proton","Electron","Neutron","Nucleus"],2,"Neutrons are neutral."]],
+e:["Know all three observations from the gold foil experiment <b>and</b> the conclusion for each.","Learn the table of mass and charge for proton, neutron and electron.","Always link evidence to conclusion: ‘Because…, this shows…’."],
+x:["Describe Rutherford’s gold foil experiment and state what it showed about the atom. (7 marks)","Alpha particles fired at thin gold foil; detected on a fluorescent screen. Most passed straight through → atom mostly empty space. Some deflected → positive charge concentrated in a small region. Very few bounced back → nucleus is small, dense, positive and contains nearly all the mass."]},
+
+{t:"Atomic Structure: The Bohr and Orbital Models",d:"Spectra, energy levels, sublevels, orbitals",
+s:["An <b>atomic emission spectrum</b> is a set of coloured lines. Each element has its own unique line spectrum.","<b>Bohr model</b>: electrons orbit in fixed <b>energy levels</b>. Absorbing energy moves an electron up (excited state). Falling back down <b>emits a photon</b> of light with a specific energy, giving one line.","In hydrogen: falls to n = 1 give the <b>Lyman series</b> (ultraviolet) and falls to n = 2 give the <b>Balmer series</b> (visible).","Energy levels are split into <b>sublevels</b>: s, p, d, f.","Bohr’s model only worked well for hydrogen. Developments: <b>de Broglie</b> (electrons behave as waves) and <b>Heisenberg’s uncertainty principle</b> (we cannot know exact position and speed together).","The <b>orbital model</b> (Schrödinger): an <b>orbital</b> is a region of space where there is a high probability of finding an electron. s = 1 orbital (spherical), p = 3 (dumbbell), d = 5, f = 7."],
+f:[["What causes a line in an emission spectrum?","An excited electron falling to a lower energy level and emitting a photon."],["Which hydrogen series is visible?","Balmer series (falls to n = 2)."],["Which hydrogen series is ultraviolet?","Lyman series (falls to n = 1)."],["Define an orbital.","A region of space where there is a high probability of finding an electron."],["How many orbitals in s, p, d, f?","1, 3, 5, 7."],["State the Heisenberg uncertainty principle.","It is impossible to know both the exact position and momentum of an electron at the same time."]],
+z:[["When an excited electron falls to a lower level it…",["Absorbs a photon","Emits a photon","Gains mass","Leaves the atom"],1,"Energy is released as light."],["Balmer series lines are caused by falls to which level?",["n = 1","n = 2","n = 3","n = 4"],1,"n = 2 gives visible light."],["How many orbitals are in a p sublevel?",["1","2","3","5"],2,"Three p orbitals."],["An orbital is…",["A circular path","A region of high probability of finding an electron","A fixed energy level","A nucleus"],1,"This is the exam definition."]],
+e:["Always say <b>photon</b> is <b>emitted</b> when an electron falls and <b>absorbed</b> when it is promoted.","Learn the definition of an orbital word for word.","Link the Balmer series to visible light and the Lyman series to UV."],
+x:["Explain how the emission spectrum of hydrogen arises. (6 marks)","Electrons absorb energy and are excited to higher energy levels. Unstable, they fall back to lower levels. The energy difference is emitted as a photon of light. Each fall has a specific energy → a specific line. Falls to n = 2 give visible lines (Balmer series)."]},
+
+{t:"The Periodic Table: Arrangement of Electrons",d:"History, isotopes, electron configurations",
+s:["<b>Mendeleev</b> arranged elements by increasing atomic mass, left gaps for undiscovered elements and predicted their properties (e.g. gallium and germanium). <b>Moseley</b> showed arrangement by <b>atomic number</b> fixed the problems.","<b>Atomic number</b> = number of protons. <b>Mass number</b> = protons + neutrons.","<b>Isotopes</b>: atoms of the same element with the same atomic number but different mass numbers (different numbers of neutrons).","<b>Relative atomic mass</b>: the average mass of the isotopes of an element, taking abundance into account, relative to 1/12 of the mass of a carbon-12 atom.","Filling order (<b>Aufbau</b>): 1s 2s 2p 3s 3p 4s 3d 4p. <b>Pauli</b>: max 2 electrons per orbital with opposite spins. <b>Hund’s rule</b>: occupy orbitals of equal energy singly before pairing.","Exceptions: <b>Cr</b> is [Ar] 4s¹ 3d⁵ and <b>Cu</b> is [Ar] 4s¹ 3d¹⁰ (half-full and full d sublevels are stable). When forming positive ions, electrons leave the <b>4s first</b>."],
+f:[["Define isotopes.","Atoms of the same element with the same atomic number but different mass numbers."],["Define relative atomic mass.","The average mass of the isotopes of an element, taking abundance into account, relative to 1/12 the mass of a carbon-12 atom."],["State the Pauli exclusion principle.","An orbital holds a maximum of two electrons, with opposite spins."],["State Hund’s rule.","Electrons occupy orbitals of equal energy singly before pairing up."],["Electron configuration of Cu?","[Ar] 4s¹ 3d¹⁰"],["Which electrons are lost first from transition metals?","The 4s electrons."]],
+z:[["How many electrons can one orbital hold?",["1","2","6","8"],1,"Two, with opposite spins."],["The configuration of Cr is…",["[Ar] 4s² 3d⁴","[Ar] 4s¹ 3d⁵","[Ar] 4s² 3d⁵","[Ar] 3d⁶"],1,"Half-filled d sublevel is stable."],["Isotopes have the same…",["Mass number","Number of neutrons","Atomic number","Relative atomic mass"],2,"Same protons, different neutrons."],["Which rule says orbitals of equal energy fill singly first?",["Aufbau","Pauli","Hund’s rule","Octet rule"],2,"Hund’s rule."],["Chlorine is 75% ³⁵Cl and 25% ³⁷Cl. Its relative atomic mass is…",["35.5","36","35","36.5"],0,"(0.75 × 35) + (0.25 × 37) = 35.5"]],
+e:["RAM calculations: multiply each mass by its percentage, add, divide by 100.","Write configurations in the form 1s² 2s² 2p⁶… and check the electron total.","Remember the Cr and Cu exceptions, as they come up often."],
+x:["Calculate the relative atomic mass of an element that is 90% ²⁰Ne and 10% ²²Ne. (6 marks)","(90 × 20) + (10 × 22) = 1800 + 220 = 2020; ÷ 100 = 20.2"]},
+
+{t:"Chemical Bonding and Structure",d:"Ionic, covalent, shapes, anion tests",
+s:["The <b>octet rule</b>: atoms gain, lose or share electrons to get 8 in their outer shell (a noble gas configuration).","<b>Ionic bonding</b>: transfer of electrons from a metal to a non-metal, forming oppositely charged ions held by electrostatic attraction.","<b>Covalent bonding</b>: sharing of pairs of electrons between non-metals. A <b>dative (co-ordinate)</b> bond is when both shared electrons come from one atom, e.g. NH₄⁺.","<b>Shapes</b> (electron pairs repel to be as far apart as possible): BeCl₂ linear 180°; BF₃ trigonal planar 120°; CH₄ tetrahedral 109.5°; NH₃ pyramidal 107°; H₂O bent 104.5°.","<b>Anion tests</b>: chloride with AgNO₃ gives a white precipitate that dissolves in dilute ammonia. Sulfate with BaCl₂ gives a white precipitate insoluble in HCl. Carbonate with acid fizzes, and CO₂ turns limewater milky."],
+f:[["State the octet rule.","Atoms tend to gain, lose or share electrons to have eight electrons in their outer shell."],["What is a dative covalent bond?","A bond where both shared electrons come from the same atom."],["Shape and angle of water?","Bent, 104.5°."],["Shape and angle of ammonia?","Pyramidal, 107°."],["Test for chloride ions?","Add silver nitrate: white precipitate that dissolves in dilute ammonia."],["Test for carbonates?","Add acid: effervescence; CO₂ turns limewater milky."]],
+z:[["Which molecule is pyramidal?",["CH₄","NH₃","H₂O","BF₃"],1,"Three bonds and one lone pair."],["In a dative bond…",["Electrons are transferred","Both electrons come from one atom","No electrons are shared","Three pairs are shared"],1,"Both shared electrons are from one atom."],["Chloride with silver nitrate gives…",["Yellow precipitate","White precipitate soluble in dilute ammonia","Brown ring","No reaction"],1,"Silver chloride dissolves in dilute ammonia."],["BF₃ has what shape?",["Linear","Trigonal planar","Tetrahedral","Bent"],1,"Three bonding pairs, no lone pairs: 120°."]],
+e:["Draw dot-and-cross diagrams for NaCl, H₂O, NH₃, CO₂ and N₂ until automatic.","For shapes, always say <b>why</b>: electron pairs repel and get as far apart as possible.","Write the <b>result</b> of each anion test with the colour of the precipitate."],
+x:["Draw a dot-and-cross diagram for ammonia and state its shape, with a reason. (7 marks)","N with 3 bonding pairs (shared with 3 H) and 1 lone pair. Pyramidal, 107°. Four electron pairs repel and move as far apart as possible; the lone pair repels bonding pairs more strongly."]},
+
+{t:"Electronegativity and the Continuum of Chemical Bonding",d:"Polarity, intermolecular forces, properties",
+s:["<b>Electronegativity</b> is the ability of an atom to attract the bonding pair of electrons in a covalent bond. It increases across a period and decreases down a group (fluorine is highest).","<b>Continuum</b>: no electronegativity difference = pure covalent; small difference = polar covalent (δ+ and δ−); large difference = ionic.","<b>Intermolecular forces</b> (weak, between molecules): <b>van der Waals/dispersion</b> (in all), <b>dipole-dipole</b> (polar molecules), <b>hydrogen bonds</b> (H bonded to N, O or F, the strongest).","Hydrogen bonding explains why water has a high boiling point and why ice is less dense than water.","<b>Ionic compounds</b>: high melting points, brittle, conduct when molten or dissolved. <b>Covalent molecular</b>: low melting and boiling points, do not conduct."],
+f:[["Define electronegativity.","The ability of an atom to attract the bonding pair of electrons in a covalent bond."],["Which element is most electronegative?","Fluorine."],["What is a hydrogen bond?","A strong attraction between H bonded to N, O or F and a lone pair on N, O or F of another molecule."],["Why does ice float?","Hydrogen bonds hold molecules in an open lattice, so ice is less dense."],["When do ionic compounds conduct?","When molten or dissolved, because the ions are free to move."],["What forces exist in all molecules?","Van der Waals (dispersion) forces."]],
+z:[["Electronegativity is the…",["Energy to remove an electron","Ability of an atom to attract the bonding pair of electrons","Number of outer electrons","Size of an atom"],1,"Exam definition."],["Which is the strongest intermolecular force?",["Dispersion","Dipole-dipole","Hydrogen bonding","They are equal"],2,"Hydrogen bonds are the strongest."],["Why does water boil higher than H₂S?",["Hydrogen bonding","Water is heavier","Water is ionic","S–H bonds are stronger"],0,"Hydrogen bonds need more energy to break."],["Ionic compounds conduct when…",["Solid","Molten or dissolved","Never","As a gas"],1,"Ions must be free to move."]],
+e:["Explain boiling point questions using <b>intermolecular forces</b>, not bond breaking.","Use δ+ and δ− in diagrams of polar molecules.","Say the bond type <b>and</b> the force when comparing substances."],
+x:["Explain why water has a much higher boiling point than hydrogen sulfide. (5 marks)","Water molecules form hydrogen bonds (O is highly electronegative and H is bonded to O). H₂S has only weaker van der Waals/dipole forces. More energy is needed to overcome hydrogen bonds."]},
+
+{t:"Families and Trends in the Periodic Table",d:"Radius, ionisation energy, groups 1, 2, 17, 18",
+s:["<b>Atomic radius</b> decreases across a period (greater nuclear charge, same shielding) and increases down a group (more shells, more shielding).","<b>First ionisation energy</b>: energy needed to remove one mole of electrons, one from each of one mole of gaseous atoms. It increases across a period and decreases down a group. Dips: Be→B (p electron higher in energy) and N→O (electron pairing).","<b>Group 1 (alkali metals)</b>: soft, reactive, stored under oil. Reactivity increases down. Flame tests: Li red, Na yellow, K lilac. React with water to form hydroxide + hydrogen.","<b>Group 17 (halogens)</b>: Cl₂ green gas, Br₂ red-brown liquid, I₂ grey solid. Reactivity decreases down; a more reactive halogen displaces a less reactive one.","<b>Group 18 (noble gases)</b>: full outer shell, very unreactive, monatomic."],
+f:[["Trend in atomic radius across a period?","Decreases: more protons pull the electrons in, same shielding."],["Define first ionisation energy.","The energy required to remove one mole of electrons, one from each of one mole of gaseous atoms."],["Why does ionisation energy fall down a group?","The outer electron is further away and more shielded."],["Flame colours: Li, Na, K?","Red, yellow, lilac."],["Why are noble gases unreactive?","They have full outer shells."],["Trend in halogen reactivity?","Decreases down the group."]],
+z:[["Atomic radius across a period…",["Increases","Decreases","Stays the same","Is random"],1,"Nuclear charge increases with the same shielding."],["Which flame colour does potassium give?",["Yellow","Red","Lilac","Green"],2,"Potassium is lilac."],["Which halogen is a liquid at room temperature?",["Chlorine","Bromine","Iodine","Fluorine"],1,"Bromine is a red-brown liquid."],["Reactivity of group 1 metals…",["Decreases down","Increases down","Is the same","Is random"],1,"The outer electron is lost more easily."]],
+e:["For trend questions, use: <b>nuclear charge, shielding, distance</b>.","Know the two dips in ionisation energy across period 2 and the reason for each.","For displacement, write the equation, e.g. Cl₂ + 2KBr → 2KCl + Br₂."],
+x:["Explain why the first ionisation energy of sodium is lower than that of lithium. (5 marks)","Sodium’s outer electron is in the third shell, further from the nucleus. More shielding from inner electrons. Less attraction from the nucleus, so less energy is needed to remove it."]},
+
+{t:"The Mole: The Chemist’s Counting Unit",d:"Moles, grams, Avogadro constant",
+s:["A <b>mole</b> is the amount of substance containing <b>6.02 × 10²³</b> particles (the <b>Avogadro constant</b>).","<b>Moles = mass (g) ÷ molar mass (g/mol)</b>, so <b>mass = moles × molar mass</b>.","<b>Number of particles = moles × 6.02 × 10²³</b>.","Find molar mass by adding the relative atomic masses, e.g. H₂O = 2(1) + 16 = 18 g/mol.","Always show your steps: formula, substitution, answer with units. Marks are given for method."],
+f:[["What is the Avogadro constant?","6.02 × 10²³ per mole."],["Formula for moles from mass?","moles = mass ÷ molar mass."],["Molar mass of CO₂?","44 g/mol (12 + 16 + 16)."],["Number of particles in 2 mol?","2 × 6.02 × 10²³ = 1.2 × 10²⁴."],["Moles in 36 g of water?","36 ÷ 18 = 2 mol."],["Mass of 0.5 mol CO₂?","0.5 × 44 = 22 g."]],
+z:[["How many particles in 1 mole?",["6.02 × 10²³","6.02 × 10³²","3.01 × 10²³","1.66 × 10⁻²⁴"],0,"The Avogadro constant."],["Moles in 36 g of water (Mr = 18)?",["0.5","1","2","4"],2,"36 ÷ 18 = 2."],["Mass of 0.5 mol CO₂ (Mr = 44)?",["11 g","22 g","44 g","88 g"],1,"0.5 × 44 = 22 g."],["Molecules in 2 mol of O₂?",["6.02 × 10²³","1.2 × 10²⁴","3.01 × 10²³","2.4 × 10²⁴"],1,"2 × 6.02 × 10²³."]],
+e:["Always write the formula, then substitute numbers, then give units.","Check atoms vs molecules: 1 mol O₂ has 2 mol of O atoms.","Round only at the end."],
+x:["Calculate the number of molecules in 4.4 g of carbon dioxide. (Ar: C = 12, O = 16) (7 marks)","Mr = 44. Moles = 4.4 ÷ 44 = 0.1 mol. Molecules = 0.1 × 6.02 × 10²³ = 6.02 × 10²²."]},
+
+{t:"Kinetic Theory of Matter and Behaviour of Gases",d:"Gas laws and the ideal gas equation",
+s:["<b>Kinetic theory</b>: matter is made of particles in constant motion. In gases they are far apart, move randomly and collide with the container walls, causing <b>pressure</b>.","<b>Boyle’s law</b>: at constant temperature, pressure is inversely proportional to volume (PV = constant).","<b>Charles’s law</b>: at constant pressure, volume is directly proportional to <b>absolute temperature</b> (V/T = constant).","Always convert to <b>kelvin</b>: K = °C + 273. Absolute zero is 0 K (−273 °C).","<b>Combined gas law</b>: P₁V₁/T₁ = P₂V₂/T₂.","<b>Ideal gas equation</b>: <b>PV = nRT</b> with P in Pa, V in m³, T in K and R = 8.31 J K⁻¹ mol⁻¹. 1 L = 10⁻³ m³."],
+f:[["State Boyle’s law.","At constant temperature, the pressure of a fixed mass of gas is inversely proportional to its volume."],["State Charles’s law.","At constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature."],["Convert 27 °C to kelvin.","300 K"],["Ideal gas equation?","PV = nRT"],["Value of R?","8.31 J K⁻¹ mol⁻¹"],["What causes gas pressure?","Particles colliding with the walls of the container."]],
+z:[["Boyle’s law says that at constant temperature…",["V ∝ T","P ∝ 1/V","P ∝ T","V is constant"],1,"Pressure and volume are inversely proportional."],["Convert 27 °C to kelvin.",["246 K","273 K","300 K","327 K"],2,"27 + 273 = 300."],["The value of R is…",["8.31 J K⁻¹ mol⁻¹","6.02 × 10²³","1.38 × 10⁻²³","0.5"],0,"Use with Pa, m³ and K."],["2 atm and 3 L is compressed to 1 L at constant T. New pressure?",["0.67 atm","3 atm","6 atm","1.5 atm"],2,"2 × 3 = P × 1, so P = 6 atm."]],
+e:["<b>Always convert to kelvin and m³ / Pa</b> in PV = nRT questions.","State the law in words <b>and</b> name the conditions held constant.","Show the rearranged formula before substituting."],
+x:["Calculate the volume of 0.5 mol of an ideal gas at 300 K and 1.0 × 10⁵ Pa. (R = 8.31) (7 marks)","V = nRT/P = (0.5 × 8.31 × 300) ÷ (1.0 × 10⁵) = 0.01247 m³ ≈ 12.5 L."]}
+];
+
+/* ===== APP ===== */
+const $=s=>document.querySelector(s),app=$("#app");
+const LS={g(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function home(){
+  const done=LS.g("done",{});
+  const n=D.filter((_,i)=>done[i+1]).length;
+  app.innerHTML=`<section class="hero"><h1>Leaving Cert Chemistry, free for every student.</h1><p>Summaries, flashcards, quizzes and exam questions for every chapter. No sign up, no cost.</p>
+  <label class="search"><span>🔎</span><input id="q" type="search" placeholder="Search a topic, e.g. isotopes, mole" aria-label="Search"></label></section>
+  <div class="meter"><small>${n} of ${D.length} chapters done</small><div class="track"><div class="fill" style="width:${n/D.length*100}%"></div></div></div>
+  <div class="grid" id="g"></div>`;
+  const draw=f=>{f=f.toLowerCase();$("#g").innerHTML=D.map((c,i)=>({c,i})).filter(({c})=>!f||(c.t+c.d+c.s.join(" ")).toLowerCase().includes(f)).map(({c,i})=>`<a class="card ${done[i+1]?"done":""}" href="#/${i+1}"><div class="num">${i+1}</div><h3>${c.t}</h3><p>${c.d}</p><span class="btn p" style="align-self:flex-start">Open chapter</span></a>`).join("")||"<p>No chapters match. Try a shorter word.</p>"};
+  draw("");$("#q").oninput=e=>draw(e.target.value);
+}
+
+function chapter(n,tab){
+  const c=D[n-1];if(!c)return home();
+  const done=LS.g("done",{});
+  const tabs=[["summary","Summary"],["flashcards","Flashcards"],["quiz","Quiz"],["exam","Exam tips"]];
+  app.innerHTML=`<a class="crumb" href="#/">← All chapters</a>
+  <div class="top"><h1>${n}. ${c.t}</h1><label class="chk"><input type="checkbox" id="dn" ${done[n]?"checked":""}> Mark as done</label></div>
+  <nav class="tabs">${tabs.map(([k,l])=>`<a class="tab ${k===tab?"on":""}" href="#/${n}/${k}">${l}</a>`).join("")}</nav><div class="panel" id="p"></div>
+  <div class="row" style="margin-bottom:40px">${n>1?`<a class="btn" href="#/${n-1}">← Chapter ${n-1}</a>`:""}${n<D.length?`<a class="btn p" href="#/${n+1}">Chapter ${n+1} →</a>`:""}</div>`;
+  $("#dn").onchange=e=>{const d=LS.g("done",{});d[n]=e.target.checked;LS.s("done",d)};
+  ({summary,flashcards,quiz,exam}[tab]||summary)(c,n);
+}
+
+function summary(c){$("#p").innerHTML=`<h3>Key points</h3><ul>${c.s.map(x=>`<li>${x}</li>`).join("")}</ul>`}
+
+function flashcards(c){
+  let i=0,fl=false,o=c.f.map((_,k)=>k);
+  const draw=()=>{const [q,a]=c.f[o[i]];
+    $("#p").innerHTML=`<p class="meta">Card ${i+1} of ${o.length}. Tap the card to flip.</p><button class="fcard ${fl?"f":""}" id="fc"><small>${fl?"Answer":"Question"}</small>${fl?a:q}</button>
+    <div class="row"><button class="btn" id="pv">Back</button><button class="btn" id="sh">Shuffle</button><button class="btn p" id="nx">Next</button></div>`;
+    $("#fc").onclick=()=>{fl=!fl;draw()};
+    $("#pv").onclick=()=>{i=(i-1+o.length)%o.length;fl=false;draw()};
+    $("#nx").onclick=()=>{i=(i+1)%o.length;fl=false;draw()};
+    $("#sh").onclick=()=>{o.sort(()=>Math.random()-.5);i=0;fl=false;draw()};};
+  draw();
+}
+
+function quiz(c,n){
+  let i=0,s=0;
+  const draw=()=>{
+    if(i>=c.z.length){const b=Math.max(LS.g("best"+n,0),s);LS.s("best"+n,b);
+      $("#p").innerHTML=`<h3>You scored ${s} out of ${c.z.length}</h3><p>Best score: ${b}/${c.z.length}</p><p style="margin:12px 0">${s===c.z.length?"Perfect. Move on to the next chapter.":"Go back through the flashcards, then try again."}</p><div class="row" style="justify-content:flex-start"><button class="btn p" id="rt">Try again</button><a class="btn" href="#/${n}/flashcards">Review flashcards</a></div>`;
+      $("#rt").onclick=()=>{i=0;s=0;draw()};return}
+    const [q,o,a,e]=c.z[i];
+    $("#p").innerHTML=`<p class="meta" style="text-align:left">Question ${i+1} of ${c.z.length}</p><h3 style="margin:8px 0 12px">${q}</h3>${o.map((t,k)=>`<button class="opt" data-k="${k}">${t}</button>`).join("")}<div id="fb"></div>`;
+    document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      const k=+b.dataset.k;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===a)x.classList.add("ok")});
+      if(k===a)s++;else b.classList.add("no");
+      $("#fb").innerHTML=`<div class="exp"><b>${k===a?"Correct.":"Not quite."}</b> ${e}</div><button class="btn p" id="nq">${i+1<c.z.length?"Next question":"See score"}</button>`;
+      $("#nq").onclick=()=>{i++;draw()};});};
+  draw();
+}
+
+function exam(c){
+  $("#p").innerHTML=`<h3>Exam tips</h3>${c.e.map(t=>`<div class="tip">${t}</div>`).join("")}
+  <h3 style="margin-top:24px">Exam-style question</h3><p>${c.x[0]}</p><details><summary>Show marking points</summary><p style="margin-top:10px">${c.x[1]}</p></details>`;
+}
+
+function route(){const m=location.hash.match(/^#\/(\d+)(?:\/(\w+))?/);window.scrollTo(0,0);m?chapter(+m[1],m[2]||"summary"):home()}
+addEventListener("hashchange",route);
+
+const th=$("#th");let t=LS.g("theme",matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+const at=()=>{document.documentElement.dataset.theme=t;th.textContent=t==="dark"?"☀️":"🌙"};
+th.onclick=()=>{t=t==="dark"?"light":"dark";LS.s("theme",t);at()};at();route();
+</script>
+</body>
+</html>
